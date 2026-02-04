@@ -1,0 +1,73 @@
+{
+    "mcpServers": {
+      "supabase": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@supabase/mcp-server-supabase"
+        ],
+        "env": {
+ "SUPABASE_URL": "https://afdhrplkntfmcqnhozbx.supabase.co/",
+        "SUPABASE_ACCESS_TOKEN": "sbp_0251d558b45774a873c116b7e558b51842c265bc"
+        },
+        "disabled": false
+      },
+      "playwright": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@executeautomation/playwright-mcp-server"
+        ],
+        "disabled": false
+      },
+      "sentry": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@sentry/mcp-server"
+        ],
+        "env": {
+          "SENTRY_AUTH_TOKEN": "${SENTRY_AUTH_TOKEN}",
+          "SENTRY_ORG": "${SENTRY_ORG}",
+          "SENTRY_PROJECT": "${SENTRY_PROJECT}"
+        },
+        "disabled": false
+      },
+      "posthog": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@posthog/mcp-server"
+        ],
+        "env": {
+          "POSTHOG_API_KEY": "${POSTHOG_API_KEY}",
+          "POSTHOG_PROJECT_ID": "${POSTHOG_PROJECT_ID}"
+        },
+        "disabled": false
+      },
+      "github": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-github"
+        ],
+        "env": {
+          "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
+        },
+        "disabled": false
+      },
+      "google": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@google/mcp-server"
+        ],
+        "env": {
+          "GOOGLE_APPLICATION_CREDENTIALS": "${GOOGLE_APPLICATION_CREDENTIALS}",
+          "GOOGLE_PROJECT_ID": "${GOOGLE_PROJECT_ID}"
+        },
+        "disabled": false
+      }
+    }
+  }
+  
